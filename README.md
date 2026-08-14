@@ -8,7 +8,7 @@
   </h1>
 
   <p align="center">
-    <a href="https://portfolio-steel-kappa-78.vercel.app/">
+    <a href="https://carlosaac23.me/">
       <img src="https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=FF7139" alt="Portfolio link" />
     </a>
     <a href="https://www.linkedin.com/in/carlos-acosta-7aa448263/">
@@ -22,21 +22,24 @@
     </a>
   </p>
 
+[![roadmap.sh](https://roadmap.sh/card/wide/6817d0293da6ef5848ccffb4?variant=dark&roadmaps=%2Cai-engineer)](https://roadmap.sh)
+
 ## 👨🏻‍💻 About Me
-  
+
 - **Name**: Carlos Acosta
 - **Located in**: Valledupar, Colombia
 - **Current job**: No job
-- **Education**: Self-Taught Developer and a Degree in Systems Engineering (Start in august 2026).
-- **Fields of interests**: Web Development, Backend Development.  
-- **Currently learning**: Go and Docker.
+- **Education**: Self-Taught Developer and a Degree in Systems Engineering (2026-2 - 2030)
+- **Fields of interests**: Web Development, Backend Development, AI Engineer.
+- **Currently learning**: Go.
 - **Hobbies**: Gaming, Movies, Gym, Reading.
 
 ## 🚀 Some Tools and Languages I Use
 
 <p align="center">
   <img src="./assets/icons/linux-icon.png" alt="linux" width="45" height="45"/>
-  <img src="./assets/icons/zed-icon.png" alt="zed" width="45" height="45"/>
+  <img src="./assets/icons/ubuntu-icon.png" alt="linux" width="45" height="45"/>
+  <img src="./assets/icons/vs-code-icon.png" alt="zed" width="45" height="45"/>
   <img src="./assets/icons/js-icon.png" alt="js" width="45" height="45"/>
   <img src="./assets/icons/ts-icon.png" alt="ts" width="45" height="45"/>
   <img src="./assets/icons/go-icon.png" alt="go" width="45" height="45"/>
@@ -49,13 +52,14 @@
   <img src="./assets/icons/express-icon.png" alt="express" width="45" height="45"/>
   <img src="./assets/icons/postgresql-icon.png" alt="postgresql" width="45" height="45"/>
   <img src="./assets/icons/mongodb-icon.png" alt="mongodb" width="45" height="45"/>
-  <img src="./assets/icons/sqlite-icon.png" alt="sqlite" width="45" height="45"/>
   <img src="./assets/icons/redis-icon.png" alt="redis" width="45" height="45"/>
   <img src="./assets/icons/git-icon.png" alt="git" width="45" height="45"/>
   <img src="./assets/icons/github-icon.png" alt="github" width="45" height="45"/>
   <img src="./assets/icons/github-actions-icon.png" alt="github-actions" width="45" height="45"/>
   <img src="./assets/icons/docker-icon.png" alt="docker" width="45" height="45"/>
   <img src="./assets/icons/vercel-icon.png" alt="vercel" width="45" height="45"/>
+  <img src="./assets/icons/cloudflare-icon.png" alt="vercel" width="45" height="45"/>
+  <img src="./assets/icons/aws-icon.png" alt="vercel" width="45" height="45"/>
 </p>
 
 You can see my main projects down here. ⬇️
