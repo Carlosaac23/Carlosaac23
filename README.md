@@ -2,7 +2,15 @@
 
 [![Carlos Acosta — AI Engineer based in Colombia](assets/background.png)](https://carlosaac23.me/)
 
-[Portfolio ↗](https://carlosaac23.me/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/carlos-acosta-7aa448263/) &nbsp; · &nbsp; [X](https://x.com/carlosaac23) &nbsp; · &nbsp; [Email](mailto:carlosaac232001@proton.me)
+<p align="center">
+  <a href="https://carlosaac23.me/" target="_blank">Portfolio ↗</a>
+  &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/carlos-acosta-7aa448263/" target="_blank">LinkedIn</a>
+  &nbsp; · &nbsp;
+  <a href="https://x.com/carlosaac23" target="_blank">X</a>
+  &nbsp; · &nbsp;
+  <a href="mailto:carlosaac232001@proton.me">Email</a>
+</p>
 
 ## About me
 
