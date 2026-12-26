@@ -3,7 +3,7 @@
 [![Carlos Acosta — AI Engineer based in Colombia](assets/background.png)](https://carlosaac23.me/)
 
 <p align="center">
-  <a href="https://carlosaac23.me/" target="_blank">Portfolio ↗</a>
+  <a href="https://carlosaac23.me/" target="_blank">Portfolio</a>
   &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/carlos-acosta-7aa448263/" target="_blank">LinkedIn</a>
   &nbsp; · &nbsp;
@@ -14,9 +14,7 @@
 
 ## About me
 
-I’m Carlos, a self-taught developer from Colombia. I build APIs and web apps, and I’m especially interested in how AI models fit into the backend.
-
-I’m studying systems engineering and expect to graduate in 2030. These days, I’m also learning Go ans Python.
+Hello, I'm Carlos. I build APIs and developer tools. I'm a self-taught developer based in Colombia, studying systems engineering with a growing focus on AI.
 
 Away from the keyboard, I like to read, watch movies, play video games and hit the gym.
 
